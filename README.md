@@ -39,8 +39,8 @@ Technical Degree in **Systems Development (SENAI Campinas)**. Currently studying
   <img alt="Kong" title="Kong API" width="35px" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/kong/default.svg"/>
   <img alt="Apache APISIX" title="Apache APISIX" width="35px" src="https://svn.apache.org/repos/asf/comdev/project-logos/originals/apisix.svg"/>
   <img alt="Traefik" title="Traefik" width="35px" src="https://raw.githubusercontent.com/traefik/traefik/master/docs/content/assets/img/traefik.logo.png"/>
-  <img alt="Wazuh" title="Wazuh" width="35px" src="https://cdn.simpleicons.org/wazuh"/>
-  <img alt="Dockhand" title="Dockhand" width="35px" src="https://raw.githubusercontent.com/Finsys/hawser/main/docs/assets/logo.png"/>
+  <img alt="Wazuh" title="Wazuh" width="35px" src="https://wazuh.com/brand-assets/Wazuh-Logo.svg"/>
+  <img alt="Dockhand" title="Dockhand" width="35px" src="https://raw.githubusercontent.com/Finsys/dockhand/main/src/images/logo.svg"/>
 </p>
 <p><strong>Frameworks</strong></p>
 <p align="left">
