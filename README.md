@@ -1,51 +1,81 @@
+<div align="center">
+
 # 👩🏻‍💻 Ana Scassa
 
-**`Full Stack Developer`**
+**Full Stack Developer**
 
-Technical Degree in **Systems Development (SENAI Campinas)**. Currently studying **Systems Analysis and Development (ADS) at FATEC** and working as an **intern at UNICAMP**, focused on **back-end development with Django and APIs**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-caroline-scassa-7abb82285/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anacaroline25190@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnaScassa)
+
+</div>
+
+---
+
+## 👋 Sobre mim
+
+- 🎓 Técnica em Desenvolvimento de Sistemas pelo **SENAI Campinas**
+- 🎓 Atualmente cursando **Análise e Desenvolvimento de Sistemas** na FATEC
+- 💼 Estagiária na **UNICAMP**
+- 🔧 Foco em **desenvolvimento back-end com Django e APIs**
+- 🌱 Estudando arquitetura de sistemas, containers e observabilidade
+- 💡 Interesse em desenvolvimento web, infraestrutura e integração de APIs
 
 ---
 
-### 🛠️ Technologies
+## 🚀 Tecnologias
 
-<p><strong>Frontend</strong></p>
-<p align="left">
-  <img alt="HTML" title="HTML" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-  <img alt="CSS" title="CSS" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
-  <img alt="JavaScript" title="JavaScript" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-  <img alt="TypeScript" title="TypeScript" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
-  <img width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"/>
-</p>
+<div align="left">
 
-<p><strong>Backend</strong></p>
-<p align="left">
-  <img alt="Python" title="Python" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img alt="PHP" title="PHP" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"/>
-</p>
+### Front-end
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
 
-<p><strong>Database</strong></p>
-<p align="left">
-  <img alt="MySQL" title="MySQL" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
-  <img alt="PostgreSQL" title="PostgreSQL" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
-</p>
+### Back-end
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
 
-<p><strong>Tools</strong></p>
-<p align="left">
-  <img alt="Docker" title="Docker" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"/>
-  <img alt="API" title="API" width="35px" src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png"/>
-  <img alt="Celery" title="Celery" width="35px" src="https://cdn.simpleicons.org/celery"/>
-  <img alt="Redis" title="Redis" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"/> 
-  <img alt="RabbitMQ" title="RabbitMQ" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg"/>
-  <img alt="Kong" title="Kong API" width="35px" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/kong/default.svg"/>
-  <img alt="Apache APISIX" title="Apache APISIX" width="35px" src="https://svn.apache.org/repos/asf/comdev/project-logos/originals/apisix.svg"/>
-  <img alt="Traefik" title="Traefik" width="35px" src="https://raw.githubusercontent.com/traefik/traefik/master/docs/content/assets/img/traefik.logo.png"/>
-  <img alt="Wazuh" title="Wazuh" width="35px" src="https://wazuh.com/brand-assets/Wazuh-Logo.svg"/>
-  <img alt="Dockhand" title="Dockhand" width="35px" src="https://raw.githubusercontent.com/Finsys/dockhand/main/src/images/logo.svg"/>
-</p>
-<p><strong>Frameworks</strong></p>
-<p align="left">
-  <img alt="Django" title="Django" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"/>
-  <img alt="React" title="React" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
-</p>
+### Banco de dados
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
+
+### Infraestrutura e DevOps
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/traefikproxy/traefikproxy-original.svg" />
+
+</div>
 
 ---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img
+  height="170"
+  src="https://github-readme-stats.vercel.app/api?username=AnaScassa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+/>
+
+<img
+  height="170"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaScassa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+/>
+
+</div>
+
+---
+
+<div align="center">
+
+💬 Sempre aberta a aprender, colaborar e construir soluções interessantes.
+
+<img src="https://komarev.com/ghpvc/?username=AnaScassa&style=for-the-badge&color=blue" />
+
+</div>
